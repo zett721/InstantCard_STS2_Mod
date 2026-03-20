@@ -1,0 +1,11 @@
+{
+  "id": "InstantCard",
+  "name": "InstantCard",
+  "author": "ze + Codex",
+  "description": "Automatically plays cards when the target is already uniquely determined.",
+  "version": "v0.1.0",
+  "has_dll": true,
+  "has_pck": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}

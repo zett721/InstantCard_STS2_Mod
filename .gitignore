@@ -1,0 +1,14 @@
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Since this repo distributes compiled mods, we don't ignore .dll or .pck or .json.
+# But we might ignore zip archives of releases to avoid committing them accidentally.
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Any local testing outputs
+/logs/
+/config.local.json
