@@ -3,7 +3,7 @@
   "name": "InstantCard",
   "author": "ze + Codex",
   "description": "Automatically plays cards when the target is already uniquely determined.",
-  "version": "v0.1.0",
+  "version": "v0.1.1",
   "has_dll": true,
   "has_pck": true,
   "dependencies": [],
